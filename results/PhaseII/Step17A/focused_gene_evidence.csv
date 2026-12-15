@@ -1,0 +1,21 @@
+﻿Rank,Gene,Community,COV_vs_H log2FC,Disease direction,COV_vs_H FDR,Reactome mapping,Unique candidate drugs,Approved-as-supplied candidates,Initial candidate-screening status,mapping_status,external_ensembl_id,external_nonzero_subjects,primary_threshold_subjects,primary_feature_eligible,sensitivity_feature_eligible,discovery_edges,mapped_edges,eligible_edges,same_direction_edges,replicated_bh_edges,replicated_by_edges,robust_bh_edges,conservative_core_edges,core_and_stable_edges,core_regulatory_edges,core_and_stable_and_regulatory_edges,mean_aligned_rho,bh_replication_fraction,external_network_evidence
+1,OLAH,C2,7.282,UP,9.21e-09,Mapped,16,16,Candidate(s) identified for screening,mapped,ENSG00000152463,66,21,1,1,5,5,5,5,2,2,2,2,1,0,0,0.2444041440550757,0.4,CONSERVATIVE_CORE
+2,CD177,C2,6.571,UP,2.87e-10,Mapped,0,0,No candidate in initial source table,mapped,ENSG00000204936,96,85,1,1,4,4,4,3,2,2,2,2,1,0,0,0.19263782012517422,0.5,CONSERVATIVE_CORE
+3,MAOA,C1,6.087,UP,1.14e-07,Mapped,70,36,Candidate(s) identified for screening,mapped,ENSG00000189221,94,61,1,1,2,2,2,2,1,0,1,0,0,0,0,0.22987326147387527,0.5,BH_REPLICATION_ONLY
+4,ARG1,C1,5.906,UP,1.78e-11,Mapped,25,4,Candidate(s) identified for screening,mapped,ENSG00000118520,96,96,1,1,1,1,1,1,1,1,1,1,0,0,0,0.3499659848778555,1.0,CONSERVATIVE_CORE
+5,ZDHHC19,C6,5.835,UP,3.51e-07,Not mapped,0,0,No candidate in initial source table,mapped,ENSG00000163958,96,58,1,1,4,4,3,2,2,2,2,2,1,0,0,0.25396730430554415,0.6666666666666666,CONSERVATIVE_CORE
+6,PRTN3,C3,5.458,UP,8.51e-07,Mapped,7,1,Candidate(s) identified for screening,mapped,ENSG00000196415,2,0,0,0,2,2,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+7,WFDC1,C1,5.454,UP,1.36e-07,Not mapped,0,0,No candidate in initial source table,mapped,ENSG00000103175,55,11,0,0,1,1,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+8,IL1R2,C2,5.383,UP,4.51e-10,Mapped,4,3,Candidate(s) identified for screening,mapped,ENSG00000115590,96,96,1,1,5,5,4,2,2,2,2,2,1,0,0,0.1743003269063219,0.5,CONSERVATIVE_CORE
+9,ADAMTS2,C1,5.376,UP,2.93e-09,Mapped,3,3,Candidate(s) identified for screening,mapped,ENSG00000087116,79,52,1,1,1,1,1,1,1,1,1,1,0,0,0,0.3363377715229834,1.0,CONSERVATIVE_CORE
+10,TIMP4,C1,5.057,UP,5.05e-07,Not mapped,2,2,Candidate(s) identified for screening,mapped,ENSG00000157150,28,2,0,0,2,2,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+11,LYPD2,C1,-5.008,DOWN,5.48e-11,Mapped,1,1,Candidate(s) identified for screening,mapped,ENSG00000197353,67,25,1,1,1,1,1,1,1,1,1,1,0,0,0,0.402149023656786,1.0,CONSERVATIVE_CORE
+12,MMP8,C2,4.882,UP,1.27e-05,Mapped,18,6,Candidate(s) identified for screening,mapped,ENSG00000118113,96,90,1,1,2,2,2,2,1,0,0,0,0,0,0,0.14302484639924384,0.5,BH_REPLICATION_ONLY
+13,HP,C3,4.71,UP,1.79e-10,Mapped,107,93,Candidate(s) identified for screening,mapped,ENSG00000257017,96,94,1,1,3,3,3,3,1,0,1,0,0,0,0,0.20250245056835073,0.3333333333333333,BH_REPLICATION_ONLY
+14,ALOX15B,C1,4.669,UP,5.05e-08,Mapped,66,15,Candidate(s) identified for screening,mapped,ENSG00000179593,96,49,1,1,3,3,3,3,1,1,1,1,1,0,0,0.2118807932489338,0.3333333333333333,CONSERVATIVE_CORE
+15,ELANE,C2,4.572,UP,1.28e-06,Mapped,23,7,Candidate(s) identified for screening,mapped,ENSG00000197561,37,7,0,0,1,1,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+16,DEFA3,C3,4.532,UP,2.42e-06,Mapped,1,1,Candidate(s) identified for screening,mapped,ENSG00000239839,93,90,1,1,3,3,3,2,0,0,0,0,0,0,0,0.08806905801369606,0.0,NO_BH_REPLICATION
+17,GPR84,C2,4.525,UP,7.62e-08,Mapped,22,0,Candidate(s) identified for screening,mapped,ENSG00000139572,96,81,1,1,2,2,2,2,1,0,1,0,0,0,0,0.2550259988006551,0.5,BH_REPLICATION_ONLY
+18,LINC01093,C2,4.491,UP,1.68e-07,Not mapped,0,0,No candidate in initial source table,mapped,ENSG00000249173,88,33,1,1,1,1,1,1,1,1,1,1,0,0,0,0.3899240574538313,1.0,CONSERVATIVE_CORE
+19,DAAM2,C1,4.452,UP,1.36e-06,Not mapped,43,37,Candidate(s) identified for screening,mapped,ENSG00000146122,93,60,1,1,3,3,3,3,1,1,1,1,1,0,0,0.14332675273112072,0.3333333333333333,CONSERVATIVE_CORE
+20,CLEC4D,C2,4.421,UP,7.07e-13,Mapped,0,0,No candidate in initial source table,mapped,ENSG00000166527,96,96,1,1,1,1,1,1,1,1,1,1,1,0,0,0.3870681540918635,1.0,CONSERVATIVE_CORE

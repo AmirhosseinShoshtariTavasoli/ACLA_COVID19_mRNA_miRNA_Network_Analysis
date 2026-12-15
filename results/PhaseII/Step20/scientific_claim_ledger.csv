@@ -1,0 +1,16 @@
+﻿claim,source_step,result,evidence_status,restriction
+Original A-CLA reproducibility,03B,Exact seed-42 replay in current environment,SUPPORTED,Not exact historical environment; do not claim independent algorithm superiority.
+Original A-CLA incremental value,"03C–03D,07A–07B",0/5 pilot improvements; conventional baselines achieve higher modularity,NOT_DEMONSTRATED,Historical A-CLA reference only; no superiority claim.
+Signed method,06A–06C,Smaller synthetic benchmark passed; sparse transfer failed; adaptive advantage failed,MIXED_NEGATIVE,Do not promote prototype as validated biological method; preserve R1 and Phase II failures.
+Structural significance,08B,199 degree-preserving null graphs; both Holm p=0.01,SUPPORTED_CONDITIONAL,Pilot-informed mixing; unsigned structural inference only.
+Patient robustness,09A–09B,2000 edges recovered in >=80% of subsamples; moderate partition ARI,PARTIAL,Fixed discovery feature set; not full pipeline resampling.
+External associations,10A–12B,96 COVID-only subjects; 8968 eligible; 3092 BH and 1923 BY replicated,SUPPORTED,"Association transport, not independent case-control DE or causal regulation."
+Module replication,13A–13B,12 of 38 definitions supported under both approximate null tests,SUPPORTED_EXPLORATORY,Overlapping definitions and post-hoc localization; not 12 independent discoveries.
+ICU status,14A,0/38 Holm-significant definitions in both cohorts,NOT_DEMONSTRATED,No clinical prediction or severity association claim; limited power and sex imbalance.
+Disease context,14B,Stronger aligned correlations in COVID than sepsis/healthy in discovery cohort,EXPLORATORY,Discovery reuse and selection; no confirmatory disease specificity.
+Regulatory annotation advantage,15A,No consistent advantage after stratification,NOT_DEMONSTRATED,Does not refute documented target interactions.
+Replicated evidence core,15B,1916 conservative; 407 also stable; 12 also regulatory supported,SUPPORTED_DESCRIPTIVE,"Overlapping selected subsets, no new independent tests."
+Functional enrichment,16A,143 significant records across 42 planned queries,EXPLORATORY,Custom backgrounds; degree and selection bias remain.
+Drug target replication,17A,ARG1 conservative core; MMP8 and MAOA BH only; ELANE not testable,PARTIAL,Association evidence not direct pharmacological evidence.
+Transcriptional reversal,18A–18C,Sildenafil modest positive median; two other candidates nonpositive,EXPLORATORY,"Cell-line landmark response; no direct target measurement, clinical efficacy or COVID specificity."
+VDGEI robustness,19A,Prolastin-C rank 1 in 729/729 grid; rank 1 in 12/15 ablations,SUPPORTED_DESCRIPTIVE,No independent evidence grading or clinical calibration; tier instability; original scores retained.

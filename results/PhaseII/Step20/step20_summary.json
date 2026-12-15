@@ -1,0 +1,25 @@
+{
+  "step": "P2-Step20",
+  "status": "FINAL_QC_READY_FOR_AUTHOR_REVIEW",
+  "checks": 854,
+  "failed_checks": 0,
+  "successful_run_bundles": 40,
+  "failed_attempt_bundles": 2,
+  "expected_bundles": 42,
+  "phase1_files_checked": 394,
+  "phase1_hash_matches": 394,
+  "local_inputs_checked": 20,
+  "local_inputs_matched": 20,
+  "phase1_write_operations_by_script": 0,
+  "script_sha256": "088c78dd3c362ea8cdcfa9551a4ef94ff6647f4c19bdd009e296af46a16552b1",
+  "python": "3.12.3",
+  "limitations": [
+    "This is a provenance and accounting audit, not a full pipeline replay.",
+    "Only the 394 selected Phase1 files are rehashed; the entire archive is not certified.",
+    "Early review bundles lack an explicit execution-script hash in their summary; current script bytes are compared with supplied source copies, not proof of historical execution.",
+    "The large LINCS source archive and decompressed GCTX are not rehashed in this step; their historical checksum and extraction records are retained.",
+    "Some analyses were designed after earlier results; distinguish frozen per-step settings from a fully prospective study protocol.",
+    "Infomap and independent evidence regrading were not completed; no confirmatory severity or case-control specificity validation.",
+    "No new algorithm or clinical conclusions are authorized by an integrity PASS."
+  ]
+}

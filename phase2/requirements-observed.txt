@@ -1,0 +1,12 @@
+# Current environment only; not a historical lockfile or complete dependency list.
+python-louvain==0.16
+h5py==3.16.0
+igraph==0.11.5
+leidenalg==0.10.2
+networkx==3.4.2
+numpy==1.26.4
+pandas==2.2.2
+requests==2.32.3
+scipy==1.13.0
+scikit-learn==1.4.2
+threadpoolctl==3.5.0

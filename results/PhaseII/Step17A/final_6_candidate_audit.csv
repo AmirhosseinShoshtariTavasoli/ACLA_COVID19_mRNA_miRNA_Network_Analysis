@@ -1,0 +1,7 @@
+﻿Rank,Candidate drug / product,Target gene,G /40,D /25,H /15,I /10,R /10,Deduction,VDGEI,Tier,mapping_status,external_ensembl_id,external_nonzero_subjects,primary_threshold_subjects,primary_feature_eligible,sensitivity_feature_eligible,discovery_edges,mapped_edges,eligible_edges,same_direction_edges,replicated_bh_edges,replicated_by_edges,robust_bh_edges,conservative_core_edges,core_and_stable_edges,core_regulatory_edges,core_and_stable_and_regulatory_edges,mean_aligned_rho,bh_replication_fraction,external_network_evidence
+1,Alpha1-proteinase inhibitor (human; Prolastin-C),ELANE,40,20,15,6,10,-15,76,B,mapped,ENSG00000197561,37,7,0,0,1,1,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+2,Doxycycline,MMP8,40,15,15,8,10,-15,73,B,mapped,ENSG00000118113,96,90,1,1,2,2,2,2,1,0,0,0,0,0,0,0.14302484639924384,0.5,BH_REPLICATION_ONLY
+3,Sivelestat sodium hydrate,ELANE,32,25,10,6,10,-15,68,C,mapped,ENSG00000197561,37,7,0,0,1,1,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+4,Erdosteine,ELANE,24,10,5,6,10,0,55,C,mapped,ENSG00000197561,37,7,0,0,1,1,0,0,0,0,0,0,0,0,0,,,NOT_TESTABLE
+5,Sildenafil,ARG1,32,15,0,8,10,-15,50,C,mapped,ENSG00000118520,96,96,1,1,1,1,1,1,1,1,1,1,0,0,0,0.3499659848778555,1.0,CONSERVATIVE_CORE
+6,Moclobemide,MAOA,24,0,10,4,10,0,48,C,mapped,ENSG00000189221,94,61,1,1,2,2,2,2,1,0,1,0,0,0,0,0.22987326147387527,0.5,BH_REPLICATION_ONLY

@@ -1,0 +1,9 @@
+﻿release,target,gene_id,gene_symbol,landmark,raw_annotation_json
+GSE92742,ARG1,383,ARG1,0,"{""pr_gene_id"": ""383"", ""pr_gene_symbol"": ""ARG1"", ""pr_gene_title"": ""arginase 1"", ""pr_is_bing"": ""1"", ""pr_is_lm"": ""0""}"
+GSE92742,ELANE,1991,ELANE,0,"{""pr_gene_id"": ""1991"", ""pr_gene_symbol"": ""ELANE"", ""pr_gene_title"": ""elastase, neutrophil expressed"", ""pr_is_bing"": ""0"", ""pr_is_lm"": ""0""}"
+GSE92742,MAOA,4128,MAOA,0,"{""pr_gene_id"": ""4128"", ""pr_gene_symbol"": ""MAOA"", ""pr_gene_title"": ""monoamine oxidase A"", ""pr_is_bing"": ""1"", ""pr_is_lm"": ""0""}"
+GSE92742,MMP8,4317,MMP8,0,"{""pr_gene_id"": ""4317"", ""pr_gene_symbol"": ""MMP8"", ""pr_gene_title"": ""matrix metallopeptidase 8"", ""pr_is_bing"": ""0"", ""pr_is_lm"": ""0""}"
+GSE70138,ARG1,383,ARG1,0,"{""pr_gene_id"": ""383"", ""pr_gene_symbol"": ""ARG1"", ""pr_gene_title"": ""arginase 1"", ""pr_is_bing"": ""1"", ""pr_is_lm"": ""0""}"
+GSE70138,ELANE,1991,ELANE,0,"{""pr_gene_id"": ""1991"", ""pr_gene_symbol"": ""ELANE"", ""pr_gene_title"": ""elastase, neutrophil expressed"", ""pr_is_bing"": ""0"", ""pr_is_lm"": ""0""}"
+GSE70138,MAOA,4128,MAOA,0,"{""pr_gene_id"": ""4128"", ""pr_gene_symbol"": ""MAOA"", ""pr_gene_title"": ""monoamine oxidase A"", ""pr_is_bing"": ""1"", ""pr_is_lm"": ""0""}"
+GSE70138,MMP8,4317,MMP8,0,"{""pr_gene_id"": ""4317"", ""pr_gene_symbol"": ""MMP8"", ""pr_gene_title"": ""matrix metallopeptidase 8"", ""pr_is_bing"": ""0"", ""pr_is_lm"": ""0""}"

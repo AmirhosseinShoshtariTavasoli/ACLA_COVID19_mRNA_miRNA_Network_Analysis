@@ -1,3 +1,39 @@
+# ACLA COVID-19 mRNA–miRNA Network Analysis
+
+**Phase II integration — local author-review draft. Not cleared for public redistribution.**
+
+This repository preserves the original Phase I research and extends it with the study *Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19*.
+
+## Phase II overview
+
+- Discovery cohort: GSE243219 (GSE243217 / GSE243218), 72 paired subjects; the primary network uses 35 COVID-19 and 15 healthy subjects.
+- External cohort: GSE220078 (GSE220076 / GSE220077), 96 COVID-19 subjects without healthy controls. Validation concerns association direction, not independent case-control differential expression.
+- Phase II covers comparative community detection, signed-method diagnostics, structural nulls, paired resampling, external edge and module replication, exploratory ICU and regulatory analyses, LINCS perturbation context and VDGEI weight sensitivity. Negative findings are retained. The results do not establish clinical prediction, causal regulation, drug efficacy, or A-CLA superiority.
+- Original Phase I files are preserved. The historical baseline is commit `7135087`, tagged locally as `v1.0-phase1` pending release.
+
+## Phase II files
+
+- `phase2/Scripts/`: 43 byte-preserving archival source scripts.
+- `results/PhaseII/`: 63 selected numerical files, not a complete output archive.
+- `provenance/phase2/`: frozen hashes, source map and observed dependencies.
+- `docs/phase2/`: [overview](docs/phase2/README.md), [workflow](docs/phase2/WORKFLOW.md) and [release gates](docs/phase2/RELEASE_GATES.md).
+- `phase2/requirements-observed.txt`: observed current dependencies, not a complete historical lockfile.
+- `tests/validate_phase2_repository.py`: offline SHA-256 integrity verification.
+
+Run from the repository root:
+
+```powershell
+py -3.12 tests/validate_phase2_repository.py
+```
+
+This is file-identity verification, not full scientific reproduction. The scripts retain original path conventions and require additional stage-specific inputs, settings and dependencies; failed or superseded attempts are included. No full pipeline replay was performed. Raw expression matrices and private review archives are not included. GEO and LINCS datasets must be obtained from their original providers. The existing root license and citation files are retained unchanged; the scope of rights and citation metadata for the extension must be reviewed before release. Do not push this local branch until the release gates are satisfied.
+
+## Historical Phase I README (preserved verbatim below)
+
+The original repository's directory spelling `expriments/` is retained to preserve its paths.
+
+---
+
 # ACLA_COVID19_mRNA_miRNA_Network_Analysis
 
 Reproducibility package for the manuscript **“Paired mRNA–miRNA Network Analysis with A-CLA Reveals Cross-Modal Communities and Evidence-Prioritized Drug Candidates in COVID-19.”**

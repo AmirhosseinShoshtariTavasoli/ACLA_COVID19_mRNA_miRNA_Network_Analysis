@@ -1,0 +1,13 @@
+﻿family,candidate,scenarios,score_min,score_median,score_max,rank_best,rank_worst,rank1_count,sole_rank1_count,rank1_tied_count,original_rank_retained_count,original_tier_retained_count,tier_A_count,tier_B_count,tier_C_count
+weight_grid,Alpha1-proteinase inhibitor (human; Prolastin-C),729,65.3378378378,76.0,86.2209302326,1,1,729,729,0,729,268,243,268,218
+weight_grid,Doxycycline,729,61.2837837838,73.0,84.1279069767,2,3,0,0,0,702,324,148,324,257
+weight_grid,Sivelestat sodium hydrate,729,57.7325581395,68.0,78.7162162162,2,3,0,0,0,693,474,0,255,474
+weight_grid,Erdosteine,729,51.3157894737,55.0,58.3333333333,4,5,0,0,0,507,729,0,0,729
+weight_grid,Sildenafil,729,36.5909090909,50.0,62.7380952381,4,6,0,0,0,204,729,0,0,729
+weight_grid,Moclobemide,729,41.0810810811,48.0,53.9534883721,5,6,0,0,0,427,729,0,0,729
+leave_one_out,Alpha1-proteinase inhibitor (human; Prolastin-C),15,62.5,75.0,87.1666666667,1,2,12,9,3,12,8,4,8,3
+leave_one_out,Doxycycline,15,57.5,72.5,89.8333333333,1,3,3,3,0,9,7,3,7,5
+leave_one_out,Sivelestat sodium hydrate,15,54.8333333333,69.8333333333,78.3823529412,1,5,3,0,3,7,8,0,7,8
+leave_one_out,Erdosteine,15,50.0,54.4444444444,60.0,4,5,0,0,0,9,15,0,0,15
+leave_one_out,Sildenafil,15,32.5,48.3333333333,68.9705882353,4,6,0,0,0,4,15,0,0,15
+leave_one_out,Moclobemide,15,40.0,44.7058823529,64.0,3,6,0,0,0,7,15,0,0,15

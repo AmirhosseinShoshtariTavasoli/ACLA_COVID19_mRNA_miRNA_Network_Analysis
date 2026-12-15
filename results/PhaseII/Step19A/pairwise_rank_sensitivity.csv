@@ -1,0 +1,16 @@
+﻿candidate_a,candidate_b,scenarios,a_higher,tie,b_higher
+Alpha1-proteinase inhibitor (human; Prolastin-C),Doxycycline,729,729,0,0
+Alpha1-proteinase inhibitor (human; Prolastin-C),Sivelestat sodium hydrate,729,729,0,0
+Alpha1-proteinase inhibitor (human; Prolastin-C),Erdosteine,729,729,0,0
+Alpha1-proteinase inhibitor (human; Prolastin-C),Sildenafil,729,729,0,0
+Alpha1-proteinase inhibitor (human; Prolastin-C),Moclobemide,729,729,0,0
+Doxycycline,Sivelestat sodium hydrate,729,693,9,27
+Doxycycline,Erdosteine,729,729,0,0
+Doxycycline,Sildenafil,729,729,0,0
+Doxycycline,Moclobemide,729,729,0,0
+Sivelestat sodium hydrate,Erdosteine,729,729,0,0
+Sivelestat sodium hydrate,Sildenafil,729,729,0,0
+Sivelestat sodium hydrate,Moclobemide,729,729,0,0
+Erdosteine,Sildenafil,729,505,2,222
+Erdosteine,Moclobemide,729,729,0,0
+Sildenafil,Moclobemide,729,427,1,301

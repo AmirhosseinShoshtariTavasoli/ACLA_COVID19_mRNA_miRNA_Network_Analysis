@@ -1,0 +1,12 @@
+import_name,distribution,installed_version
+community,python-louvain,0.16
+h5py,h5py,3.16.0
+igraph,igraph,0.11.5
+leidenalg,leidenalg,0.10.2
+networkx,networkx,3.4.2
+numpy,numpy,1.26.4
+pandas,pandas,2.2.2
+requests,requests,2.32.3
+scipy,scipy,1.13.0
+sklearn,scikit-learn,1.4.2
+threadpoolctl,threadpoolctl,3.5.0

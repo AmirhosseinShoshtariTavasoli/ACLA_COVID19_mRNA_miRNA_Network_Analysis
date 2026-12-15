@@ -1,0 +1,5 @@
+phase2/Scripts/** -text
+results/PhaseII/** -text
+provenance/phase2/frozen_files.csv -text
+src/08_acla_community_detection/D10I_FROZEN_EXECUTION_WRAPPER.py -text
+src/08_acla_community_detection/A-CLA.02.01.Modularity.PUBLICATION_PROVENANCE_COPY.py -text

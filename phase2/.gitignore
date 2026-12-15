@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+phase1/
+phase2/Data/
+phase2/Results/
+phase2/Logs/
+phase2/Manuscript/

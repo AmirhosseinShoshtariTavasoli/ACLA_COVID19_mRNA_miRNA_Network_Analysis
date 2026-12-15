@@ -1,0 +1,4 @@
+scope,eligible_edges,eligible_mrnas,eligible_mirnas,regulatory_edges,replicated_bh_edges,replicated_bh_mrnas,replicated_bh_mirnas,replicated_by_edges,replicated_by_mrnas,replicated_by_mirnas,robust_bh_edges,robust_bh_mrnas,robust_bh_mirnas,conservative_core_edges,conservative_core_mrnas,conservative_core_mirnas,discovery_stable_edges,discovery_stable_mrnas,discovery_stable_mirnas,core_and_stable_edges,core_and_stable_mrnas,core_and_stable_mirnas,core_and_effect_edges,core_and_effect_mrnas,core_and_effect_mirnas,core_regulatory_edges,core_regulatory_mrnas,core_regulatory_mirnas
+all,8968,3681,32,1591,3092,2093,26,1923,1489,21,2702,1925,22,1916,1486,19,1673,1124,21,407,384,11,1916,1486,19,71,69,12
+association_only,7377,3459,32,0,2909,2010,26,1852,1451,21,2571,1865,22,1845,1448,19,1379,1014,21,395,375,9,1845,1448,19,0,0,0
+regulatory,1591,864,26,1591,183,155,17,71,69,12,131,118,15,71,69,12,294,186,13,12,12,6,71,69,12,71,69,12
