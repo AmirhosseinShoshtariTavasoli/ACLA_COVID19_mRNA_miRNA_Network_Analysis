@@ -1,6 +1,6 @@
 # ACLA COVID-19 mRNA–miRNA Network Analysis
 
-**Phase II integration — local author-review draft. Not cleared for public redistribution.**
+**Phase I and Phase II research archive — Phase II release approved by the authors.**
 
 This repository preserves the original Phase I research and extends it with the study *Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19*.
 
@@ -9,7 +9,7 @@ This repository preserves the original Phase I research and extends it with the 
 - Discovery cohort: GSE243219 (GSE243217 / GSE243218), 72 paired subjects; the primary network uses 35 COVID-19 and 15 healthy subjects.
 - External cohort: GSE220078 (GSE220076 / GSE220077), 96 COVID-19 subjects without healthy controls. Validation concerns association direction, not independent case-control differential expression.
 - Phase II covers comparative community detection, signed-method diagnostics, structural nulls, paired resampling, external edge and module replication, exploratory ICU and regulatory analyses, LINCS perturbation context and VDGEI weight sensitivity. Negative findings are retained. The results do not establish clinical prediction, causal regulation, drug efficacy, or A-CLA superiority.
-- Original Phase I files are preserved. The historical baseline is commit `7135087`, tagged locally as `v1.0-phase1` pending release.
+- Original Phase I files are preserved. The historical baseline is commit `7135087`, available under the published tag `v1.0-phase1`. The integrated Phase II research snapshot is available under `v2.0-phase2`; subsequent documentation corrections are maintained on `main`.
 
 ## Phase II files
 
@@ -26,7 +26,7 @@ Run from the repository root:
 py -3.12 tests/validate_phase2_repository.py
 ```
 
-This is file-identity verification, not full scientific reproduction. The scripts retain original path conventions and require additional stage-specific inputs, settings and dependencies; failed or superseded attempts are included. No full pipeline replay was performed. Raw expression matrices and private review archives are not included. GEO and LINCS datasets must be obtained from their original providers. The existing root license and citation files are retained unchanged; the scope of rights and citation metadata for the extension must be reviewed before release. Do not push this local branch until the release gates are satisfied.
+This is file-identity verification, not full scientific reproduction. The scripts retain original path conventions and require additional stage-specific inputs, settings and dependencies; failed or superseded attempts are included. No full pipeline replay was performed. Raw expression matrices and private review archives are not included. GEO and LINCS datasets must be obtained from their original providers. The authors have confirmed approval of the repository scope and redistribution of the selected materials. The existing root license and citation files are retained unchanged; third-party materials remain subject to their own terms. Approval for this selected release does not authorize redistribution of additional source datasets or private archives. See [release and verification record](docs/phase2/RELEASE_GATES.md).
 
 ## Historical Phase I README (preserved verbatim below)
 
