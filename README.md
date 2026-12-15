@@ -1,38 +1,85 @@
 # ACLA COVID-19 mRNA–miRNA Network Analysis
 
-**Phase I and Phase II research archive — Phase II release approved by the authors.**
+**Phase I and Phase II research archive — author-approved Phase II release.**
 
-This repository preserves the original Phase I research and extends it with the study *Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19*.
+This repository accompanies the unpublished manuscript *Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19* and preserves the original Phase I research. It provides archived source code, selected numerical results and provenance for an independent-cohort assessment of paired whole-blood mRNA–miRNA associations.
 
-## Phase II overview
+## Study design and data
 
-- Discovery cohort: GSE243219 (GSE243217 / GSE243218), 72 paired subjects; the primary network uses 35 COVID-19 and 15 healthy subjects.
-- External cohort: GSE220078 (GSE220076 / GSE220077), 96 COVID-19 subjects without healthy controls. Validation concerns association direction, not independent case-control differential expression.
-- Phase II covers comparative community detection, signed-method diagnostics, structural nulls, paired resampling, external edge and module replication, exploratory ICU and regulatory analyses, LINCS perturbation context and VDGEI weight sensitivity. Negative findings are retained. The results do not establish clinical prediction, causal regulation, drug efficacy, or A-CLA superiority.
-- Original Phase I files are preserved. The historical baseline is commit `7135087`, available under the published tag `v1.0-phase1`. The integrated Phase II research snapshot is available under `v2.0-phase2`; subsequent documentation corrections are maintained on `main`.
+| Cohort | GEO accession | Paired subjects | Analytical role |
+| --- | --- | ---: | --- |
+| Discovery | [GSE243219](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243219) ([mRNA: GSE243217](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243217), [miRNA: GSE243218](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243218)) | 72 | 35 COVID-19, 22 sepsis and 15 healthy subjects; primary association network uses 50 COVID-19/healthy subjects |
+| External validation | [GSE220078](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220078) ([mRNA: GSE220076](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220076), [miRNA: GSE220077](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220077)) | 96 | COVID-19 only; association-direction validation, not independent case–control differential-expression replication |
 
-## Phase II files
+Additional perturbation context uses LINCS [GSE92742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742) and [GSE70138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138). Obtain original datasets and annotations from their providers under the applicable terms.
 
-- `phase2/Scripts/`: 43 byte-preserving archival source scripts.
-- `results/PhaseII/`: 63 selected numerical files, not a complete output archive.
-- `provenance/phase2/`: frozen hashes, source map and observed dependencies.
-- `docs/phase2/`: [overview](docs/phase2/README.md), [workflow](docs/phase2/WORKFLOW.md) and [release gates](docs/phase2/RELEASE_GATES.md).
-- `phase2/requirements-observed.txt`: observed current dependencies, not a complete historical lockfile.
-- `tests/validate_phase2_repository.py`: offline SHA-256 integrity verification.
+## Key findings
 
-Run from the repository root:
+| Result | Archived finding |
+| --- | --- |
+| Discovery network | 4,508 nodes and 11,531 stable cross-modal associations |
+| Historical A-CLA partition | 8 communities; modularity Q = 0.502269; exact partition recovered in a current-environment compatibility replay (ARI = 1.0) |
+| Community detection comparison | Conventional methods achieved higher modularity; signed-method experiments did not demonstrate robust transfer to sparse discovery-scale graphs |
+| Structural null analysis | 199 degree-preserving null graphs; both tested structural statistics had Holm-adjusted p = 0.01, conditional on the null design |
+| External directional concordance | 6,442 of 8,968 eligible associations (71.8%) |
+| Directional replication with multiplicity correction | 3,092 BH-significant and 1,923 BY-significant associations in the primary external model |
+| Conservative replication core | 1,916 associations; 407 also satisfied the additional discovery-resampling stability criterion |
+| Module replication | 12 of 38 overlapping module definitions supported by both approximate null procedures; exploratory localization, not 12 independent discoveries |
+| ICU association | No Holm-significant module among 38 tested definitions; clinical prediction was not established |
+
+The counts above refer to different, sometimes overlapping evidence criteria. They are not independent discoveries and must not be added together. See the [scientific claim ledger](results/PhaseII/Step20/scientific_claim_ledger.csv), [primary external results](results/PhaseII/Step12A/primary_edge_results.csv), [replication core summary](results/PhaseII/Step15B/evidence_summary.csv) and [module null tests](results/PhaseII/Step13B/module_null_tests.csv).
+
+Phase II also includes comparative community detection, signed-method diagnostics, structural nulls, paired resampling, exploratory disease-context and regulatory analyses, enrichment, LINCS perturbation context and VDGEI weight sensitivity. Negative findings are retained. The results do not establish clinical prediction, causal miRNA regulation, drug efficacy, or A-CLA superiority. Pharmacological and enrichment findings remain exploratory.
+
+## Repository contents and versions
+
+| Path | Contents |
+| --- | --- |
+| `src/`, `config/`, `legacy/`, `expriments/` | Historical Phase I executable lineage, settings and development records (original spelling retained) |
+| `phase2/Scripts/` | 43 byte-preserving archival source scripts, including unsuccessful and superseded attempts |
+| `results/PhaseII/` | 63 selected numerical files, not a complete output archive |
+| `provenance/phase2/` | Frozen SHA-256 hashes, source map and observed dependencies |
+| `phase2/requirements-observed.txt` | Observed Phase II dependencies, not a complete historical lockfile |
+| `docs/phase2/` | [Overview](docs/phase2/README.md), [workflow](docs/phase2/WORKFLOW.md), and [release and verification record](docs/phase2/RELEASE_GATES.md) |
+| `tests/` | Phase I and Phase II integrity validators |
+
+- [v1.0-phase1](https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis/tree/v1.0-phase1) — preserved original Phase I research (commit `7135087`).
+- [v2.0-phase2](https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis/tree/v2.0-phase2) — integrated Phase II research snapshot (commit `195b107`).
+- [main](https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis/tree/main) — integrated archive with subsequent documentation corrections. The research snapshot tags are not moved when documentation is updated.
+
+## Integrity verification and reproducibility
+
+From the repository root in Windows PowerShell, with Python 3.12 available:
 
 ```powershell
+py -3.12 tests/validate_repository.py
 py -3.12 tests/validate_phase2_repository.py
 ```
 
-This is file-identity verification, not full scientific reproduction. The scripts retain original path conventions and require additional stage-specific inputs, settings and dependencies; failed or superseded attempts are included. No full pipeline replay was performed. Raw expression matrices and private review archives are not included. GEO and LINCS datasets must be obtained from their original providers. The authors have confirmed approval of the repository scope and redistribution of the selected materials. The existing root license and citation files are retained unchanged; third-party materials remain subject to their own terms. Approval for this selected release does not authorize redistribution of additional source datasets or private archives. See [release and verification record](docs/phase2/RELEASE_GATES.md).
+The Phase I validator checks the recovered historical source identities; the Phase II validator checks the 106 frozen files (43 scripts and 63 numerical files) against their recorded sizes and SHA-256 hashes. These checks verify file identity, not full scientific reproduction.
 
-## Historical Phase I README (preserved verbatim below)
+The scripts intentionally retain the original project path conventions and require additional stage-specific inputs, settings and dependencies; failed or superseded attempts are included. Do not execute every script sequentially. No full end-to-end pipeline replay was performed. Raw expression matrices and private review archives are not included. See the [workflow documentation](docs/phase2/WORKFLOW.md) and [release and verification record](docs/phase2/RELEASE_GATES.md).
 
-The original repository's directory spelling `expriments/` is retained to preserve its paths.
+## Citation
 
----
+Please cite the versioned research archive and, where relevant, the accompanying manuscript and the original A-CLA method. Machine-readable citations are provided in [CITATION.cff](CITATION.cff) and [CITATION.bib](CITATION.bib). The root CFF is the canonical citation metadata for the expanded archive.
+
+**Research archive:** Shoshtari Tavasoli A, Fathinavid A, Asadi P. ACLA COVID-19 mRNA–miRNA Network Analysis: Phase I and Phase II research archive. Version v2.0-phase2. GitHub; 2026. [Versioned research snapshot](https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis/tree/v2.0-phase2).
+
+**Accompanying manuscript (unpublished):** Shoshtari Tavasoli A, Fathinavid A, Asadi P. Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19. Unpublished manuscript; 2026. No journal publication or DOI is claimed for this manuscript.
+
+**Original A-CLA method:** Fathinavid A, Shoshtari Tavasoli A. A-CLA: A novel adaptive cellular learning automata approach for uncovering communities in complex networks. *Computer Networks*. 2026;278:112103. [DOI: 10.1016/j.comnet.2026.112103](https://doi.org/10.1016/j.comnet.2026.112103).
+
+## License and redistribution
+
+The existing [MIT license](LICENSE) is retained unchanged and applies to original repository code within its stated scope. Third-party datasets, databases, software and externally authored material remain subject to their own terms. The authors have confirmed approval of the repository scope and redistribution of the selected materials. This approval does not authorize redistribution of additional source datasets, patient-level records or private archives.
+
+## Historical Phase I documentation
+
+The original Phase I README is reproduced below without changing its content. Its statements refer to the historical Phase I workflow; current citation and version information is given above. The original directory spelling `expriments/` is retained to preserve historical paths.
+
+<details>
+<summary>Expand the original Phase I README</summary>
 
 # ACLA_COVID19_mRNA_miRNA_Network_Analysis
 
@@ -126,3 +173,6 @@ The manuscript-specific citation can be added to `CITATION.cff` after acceptance
 ## License
 
 See `LICENSE`. Third-party datasets, databases, and software retain their original licenses and terms.
+
+
+</details>

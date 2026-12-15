@@ -1,20 +1,40 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying manuscript and the A-CLA method paper."
-title: "ACLA_COVID19_mRNA_miRNA_Network_Analysis"
+message: "Please cite this versioned research archive and, where relevant, the accompanying unpublished manuscript and original A-CLA method listed in the references."
+title: "ACLA COVID-19 mRNA–miRNA Network Analysis: Phase I and Phase II research archive"
 type: software
 authors:
-  - family-names: "Shoushtari Tavasoli"
+  - family-names: "Shoshtari Tavasoli"
     given-names: "Amirhossein"
     orcid: "https://orcid.org/0009-0005-9985-1423"
-version: "1.0.0"
-date-released: "2026-11-07"
-repository-code: "https://github.com/REPLACE_WITH_USERNAME/ACLA_COVID19_mRNA_miRNA_Network_Analysis"
-keywords:
-  - COVID-19
-  - mRNA
-  - miRNA
-  - A-CLA
-  - community detection
-  - transcriptomics
-  - network biology
-  - drug repositioning
+  - family-names: "Fathinavid"
+    given-names: "Amirhossein"
+  - family-names: "Asadi"
+    given-names: "Pegah"
+version: "v2.0-phase2"
+repository-code: "https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis"
+url: "https://github.com/AmirhosseinShoshtariTavasoli/ACLA_COVID19_mRNA_miRNA_Network_Analysis/tree/v2.0-phase2"
+references:
+  - type: unpublished
+    title: "Cross-Cohort Validation and Structural Robustness of Paired mRNA–miRNA Association Networks in COVID-19"
+    authors:
+      - family-names: "Shoshtari Tavasoli"
+        given-names: "Amirhossein"
+        orcid: "https://orcid.org/0009-0005-9985-1423"
+      - family-names: "Fathinavid"
+        given-names: "Amirhossein"
+      - family-names: "Asadi"
+        given-names: "Pegah"
+    year: 2026
+    notes: "Unpublished manuscript; no journal, publication DOI or acceptance claimed."
+  - type: article
+    title: "A-CLA: A novel adaptive cellular learning automata approach for uncovering communities in complex networks"
+    authors:
+      - family-names: "Fathinavid"
+        given-names: "Amirhossein"
+      - family-names: "Shoshtari Tavasoli"
+        given-names: "Amirhossein"
+    journal: "Computer Networks"
+    year: 2026
+    volume: 278
+    doi: "10.1016/j.comnet.2026.112103"
+    notes: "Article number 112103."
