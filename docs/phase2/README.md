@@ -14,9 +14,9 @@ This study evaluates cross-cohort association-direction replication, structural 
 - `results/PhaseII/`: 63 selected numerical outputs; not the complete research archive.
 - `provenance/`: checksums, result sources and observed dependency versions.
 - `docs/`: workflow scope and release gates.
-- `verify_repository.py`: offline hash verification of the frozen files.
+- `tests/validate_phase2_repository.py`: offline hash verification of the frozen files.
 
-Run `python verify_repository.py` from the repository root. This verifies file identity, not scientific reproducibility. Scripts require original project inputs, folder conventions, historical settings and stage-specific prerequisites not all included here. Do not execute every script sequentially: failed development attempts and superseded variants are preserved. No full replay was performed. No raw expression matrices, clinical metadata, prior review ZIPs or patient-level module scores are intentionally included. Automated screening does not prove anonymity or redistribution permission.
+Run `python tests/validate_phase2_repository.py` from the repository root. This verifies file identity, not scientific reproducibility. Scripts require original project inputs, folder conventions, historical settings and stage-specific prerequisites not all included here. Do not execute every script sequentially: failed development attempts and superseded variants are preserved. No full replay was performed. No raw expression matrices, clinical metadata, prior review ZIPs or patient-level module scores are intentionally included. Automated screening does not prove anonymity or redistribution permission.
 
 ## Licensing and availability
 No license has been assigned pending author and third-party rights review. Data acquisition should use official GEO accessions and original annotation providers under their respective terms. Public release and exact URL/tag are pending.
